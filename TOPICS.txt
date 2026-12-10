@@ -1,0 +1,16 @@
+pubg
+pubg-windows
+pubg-offline
+pubg-tool
+pubg-stutter-windows
+pubg-stutter-offline
+pubg-stutter-tool
+stutter-fix
+fps-drops
+frame-pacing
+performance-fix
+pubg-stutter-fix
+pubg-crash-fix
+pubg-troubleshooting
+pubg-stutter-fix-windows
+pubg-shader-cache-cleanup

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://borderclimbercrane.github.io/pubg-stutter-fix/sitemap.xml
